@@ -42,7 +42,7 @@ function Header({ onOpen }: { onOpen: OpenDialog }) {
     <Brand />
     <button ref={menuButton} className="menu-toggle icon-button" aria-label={menuOpen ? 'Tutup menu' : 'Buka menu'} aria-expanded={menuOpen} aria-controls="main-nav" onClick={() => setMenuOpen(!menuOpen)}><Icon name={menuOpen ? 'close' : 'menu'} /></button>
     <nav id="main-nav" className={`main-nav ${menuOpen ? 'is-open' : ''}`} aria-label="Navigasi utama" onClick={close}>
-      <a href="#produk">Produk</a><a href="#cara-kerja">Cara Kerja</a><a href="#untuk-tim">Untuk Tim</a><a href="#tentang">Tentang Project</a>
+      <a href="#cara-kerja">Cara Kerja</a><a href="#produk">Produk</a><a href="#untuk-tim">Untuk Tim</a><a href="#tentang">Tentang Project</a>
       <div className="nav-actions"><Action kind="app" onOpen={onOpen} className="button button-text" /><Action onOpen={onOpen} /></div>
     </nav>
   </div></header>;
@@ -191,7 +191,7 @@ function Closing({ onOpen }: { onOpen: OpenDialog }) {
 }
 
 function Footer() {
-  return <footer className="site-footer"><div className="container"><div className="footer-top"><div><Brand /></div><nav aria-label="Navigasi footer"><a href="#produk">Produk</a><a href="#cara-kerja">Cara Kerja</a><a href="#untuk-tim">Untuk Tim</a><a href="#faq">FAQ</a><a href={repository} target="_blank" rel="noopener noreferrer">GitHub</a></nav></div><div className="footer-bottom"><span>© {new Date().getFullYear()} SobatNira</span><a href="#beranda">Kembali ke atas</a></div></div></footer>;
+  return <footer className="site-footer"><div className="container"><div className="footer-top"><div><Brand /></div><nav aria-label="Navigasi footer"><a href="#cara-kerja">Cara Kerja</a><a href="#produk">Produk</a><a href="#untuk-tim">Untuk Tim</a><a href="#faq">FAQ</a><a href={repository} target="_blank" rel="noopener noreferrer">GitHub</a></nav></div><div className="footer-bottom"><span>© {new Date().getFullYear()} SobatNira</span><a href="#beranda">Kembali ke atas</a></div></div></footer>;
 }
 
 export default function App() {
